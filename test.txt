@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Cambio realizado en la rama main
+=======
+Cambio realizado por la rama-natalia
+>>>>>>> rama-natalia
